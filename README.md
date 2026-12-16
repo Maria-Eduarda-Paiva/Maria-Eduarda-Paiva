@@ -13,6 +13,7 @@
 
 ## 👋 Sobre Mim
 
+- 📚 Cursando **Desenvolvimento de Sistemas** no SENAI
 - 📚 Cursando **Automação Industrial** na ETEC JS
 - 🎯 Diadema - SP
 - 🎲 Gosto de ler livros e desenhar
